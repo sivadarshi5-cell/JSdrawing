@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    color: white;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 25px;
+    display: flex;
+    gap: 25px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.toolbar {
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.toolbar h2,
+.canvas-section h2 {
+    font-size: 20px;
+    color: #5b4bc4;
+    margin-bottom: 10px;
+}
+
+.toolbar label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+select,
+input,
+button {
+    width: 100%;
+}
+
+select {
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+input[type="color"] {
+    height: 45px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    cursor: pointer;
+    accent-color: #6c5ce7;
+}
+
+#widthValue {
+    font-size: 13px;
+    color: #666;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #6c5ce7;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4834b5;
+    transform: translateY(-2px);
+}
+
+#clear {
+    background: #ff6b6b;
+}
+
+#clear:hover {
+    background: #e74c3c;
+}
+
+#download {
+    background: #20bf6b;
+}
+
+#download:hover {
+    background: #159957;
+}
+
+.canvas-section {
+    flex: 1;
+    min-width: 0;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    padding: 25px;
+    font-size: 14px;
+}
+
+@media (max-width: 750px) {
+    .container {
+        flex-direction: column;
+        margin: 15px;
+    }
+
+    .toolbar {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}

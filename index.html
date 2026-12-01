@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Canvas - Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎨 Creative Canvas</h1>
+        <p>Unleash your creativity and draw anything you imagine!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="toolbar">
+
+            <h2>Drawing Tools</h2>
+
+            <label for="shape">Select Tool</label>
+            <select id="shape">
+                <option value="pencil">Pencil</option>
+                <option value="line">Line</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="circle">Circle</option>
+                <option value="eraser">Eraser</option>
+            </select>
+
+            <label for="color">Drawing Color</label>
+            <input type="color" id="color" value="#6c5ce7">
+
+            <label for="width">Line Width</label>
+            <input type="range" id="width" min="1" max="30" value="5">
+            <span id="widthValue">5 px</span>
+
+            <button id="clear">🗑️ Clear Canvas</button>
+            <button id="download">⬇️ Download Drawing</button>
+
+        </section>
+
+        <section class="canvas-section">
+            <h2>Your Drawing Area</h2>
+            <canvas id="canvas" width="800" height="500"></canvas>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created with ❤️ using HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
